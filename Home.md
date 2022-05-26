@@ -7,6 +7,12 @@ O projeto Farol Verde pretende disponibilizar aos eleitores brasileiros informa�
 
 --- Principais funcionalidades
 
+O foco é a página de candidato
+
+![Screenshot from 2022-05-26 11-20-40](https://user-images.githubusercontent.com/2107018/170509544-6c989b50-70f2-4304-b7e8-36099bcc0381.png)
+
+Board do [Miro](https://miro.com/app/board/uXjVOx1Poh0=/)
+
 ### Fluxograma do usuário
 
 Pensando no eleitor como principal operador do sistema, temos inicialmente o seguinte macrofluxo de uso da plataforma:
