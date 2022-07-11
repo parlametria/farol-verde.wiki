@@ -6,18 +6,19 @@ Início: 01/06/2022
 
 ## Desenho e arquitetura
 
-
-
 ![image](https://user-images.githubusercontent.com/8169140/177996291-02700f3e-8125-4348-ac8a-d1a10896a203.png)
 
 Board do [Miro](https://miro.com/app/board/uXjVOx1Poh0=/)
 
+## Roadmap
+![image](https://user-images.githubusercontent.com/8169140/178363011-b542ee83-fb68-4e7d-881d-31708c8f6ef2.png)
+Atualizado em 11/07/2022
+Link para o [Miro](https://miro.com/welcomeonboard/NEN4VWw2TmxMOXlXeTJBcG42enQ2dVNvWjhTWlhTQ1E5cURDSFlmU25SOEFFRHpQTEVJMzB3dXk0alcxRWR5YnwzMDc0NDU3MzU5NzMzMDk0OTI3?share_link_id=291052710873)
 
 
-### Fluxograma do usuário
+## Fluxograma do usuário
 
 Pensando no eleitor como principal operador do sistema, temos inicialmente o seguinte macrofluxo de uso da plataforma:
-
 
 
 ### Wireframes
