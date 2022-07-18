@@ -11,8 +11,8 @@ Início: 01/06/2022
 Board do [Miro](https://miro.com/app/board/uXjVOx1Poh0=/)
 
 ## Roadmap
-![image](https://user-images.githubusercontent.com/8169140/178363011-b542ee83-fb68-4e7d-881d-31708c8f6ef2.png)
-Atualizado em 11/07/2022
+![image](https://user-images.githubusercontent.com/8169140/179605129-8f7d73ce-7556-4ef6-93bb-d7c0b85a6ac0.png)
+Atualizado em 18/07/2022
 Link para o [Miro](https://miro.com/welcomeonboard/NEN4VWw2TmxMOXlXeTJBcG42enQ2dVNvWjhTWlhTQ1E5cURDSFlmU25SOEFFRHpQTEVJMzB3dXk0alcxRWR5YnwzMDc0NDU3MzU5NzMzMDk0OTI3?share_link_id=291052710873)
 
 
